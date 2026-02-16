@@ -1,0 +1,2 @@
+drwxrwxr-x u1/u1             0 2026-02-15 19:45 home/u1/webapp-deploy/config/
+-rw-r--r-- root/root        43 2026-02-15 19:45 home/u1/webapp-deploy/config/app_settings.conf

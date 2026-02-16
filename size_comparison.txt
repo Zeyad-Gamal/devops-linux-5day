@@ -1,0 +1,2 @@
+-rw-rw-r-- 1 u1 u1 10K Feb 15 20:04 /home/u1/webapp-deploy/backup/config_backup.tar
+-rw-rw-r-- 1 u1 u1 664 Feb 15 20:17 /home/u1/webapp_deploy.tar.gz
